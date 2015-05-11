@@ -29,3 +29,4 @@ To run ginkgo when a file is open, click on `Tools->Externals Tools->ginkgo`. Th
 * `cmd+d`: duplicate the current line.
 * `alt+shift+<cursor up>`: move the current line up.
 * `alt+shift+<cursor down>`: move the current line down.
+* Live templates. E.g. type `meth` in a Go file and then choose the live template by hitting tab to insert a method. Other live templates can be found under preferences.
