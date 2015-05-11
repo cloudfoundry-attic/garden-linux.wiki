@@ -9,7 +9,7 @@ To get decent support for Go in IntelliJ IDEA:
 1. Set the keymap to "Mac OS X 10.5+" (search for "Keymap" in Preferences).
 1. Add an external tool for running ginkgo against the current package:
     1. Under preferences, search for "External Tools".
-    1. Add an external tool with name `ginkgo`, uncheck the "Synchronize fileas after execution", specify program `ginkgo`, parameters `watch -race $FileDir$`, and working directory `$FileDir$`.
+    1. Add an external tool with name `ginkgo`, uncheck the "Synchronize files after execution", specify program `ginkgo`, parameters `watch -race $FileDir$`, and working directory `$FileDir$`.
     1. Click "Ok" and then "Apply".
 
 To run ginkgo when a file is open, click on `Tools->Externals Tools->ginkgo`. This will run ginkgo against the package containing the file and then monitor files in the package being changed and run ginkgo again.
