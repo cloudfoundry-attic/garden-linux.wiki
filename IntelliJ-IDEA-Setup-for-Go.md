@@ -1,0 +1,12 @@
+To get decent support for Go in IntelliJ IDEA:
+
+1. [Download](https://www.jetbrains.com/idea/download/) IntelliJ IDEA 14.1 or later.
+1. Install the latest alpha of the [IntelliJ Go Plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin) by adding the alpha repository to IntelliJ and then installing version 0.9.300 or later of the Go plugin.
+1. Edit `/Applications/IntelliJ IDEA 14 CE.app/Contents/Info.plist` and add the following to the VMOptions: `-Dgo.target.os=linux`
+1. Edit `Applications/IntelliJ IDEA 14.1 CE.app/Contents/bin/idea.vmoptions` and change the maximum heap and permgen sizes as follows: `Xmx=2048m` and `XX:MaxPermSize=768m`.
+1. Add an external tool for running ginkgo against the current package:
+    1. Under preferences, search for "External Tools".
+    1. Add an external tool with name `ginkgo`, uncheck the "Synchronize fileas after execution", specify program `ginkgo`, parameters `watch -race $FileDir$`, and working directory `$FileDir$`.
+    1. Click "Ok" and then "Apply".
+
+To run ginkgo when a file is open, click on `Tools->Externals Tools->ginkgo`. This will run ginkgo against the package containing the file and then monitor files in the package being changed and run ginkgo again.
