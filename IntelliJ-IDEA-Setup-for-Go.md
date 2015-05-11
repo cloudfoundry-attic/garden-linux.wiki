@@ -2,7 +2,7 @@ To get decent support for Go in IntelliJ IDEA:
 
 1. [Download](https://www.jetbrains.com/idea/download/) IntelliJ IDEA 14.1 or later.
 1. Install the latest alpha of the [IntelliJ Go Plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin) by adding the alpha repository to IntelliJ and then installing version 0.9.300 or later of the Go plugin.
-1. Edit `/Applications/IntelliJ IDEA 14 CE.app/Contents/Info.plist` and add the following to the VMOptions: `-Dgo.target.os=linux`
+1. Edit `/Applications/IntelliJ IDEA 14 CE.app/Contents/Info.plist` and add the following to the VMOptions: `-Dgo.target.os=linux`. This enables navigation to Linux-specific source code.
 1. Edit `Applications/IntelliJ IDEA 14.1 CE.app/Contents/bin/idea.vmoptions` and change the maximum heap and permgen sizes as follows: `Xmx=2048m` and `XX:MaxPermSize=768m`.
 1. Start IntelliJ.
 1. Add an external tool for running ginkgo against the current package:
