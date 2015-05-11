@@ -17,10 +17,10 @@ To run ginkgo when a file is open, click on `Tools->Externals Tools->ginkgo`. Th
 ## Useful Features
 
 * Runs goimports automatically each time a file is saved. (Note that, by default, IntelliJ saves files when it loses focus.)
-* cmd+b: Go to the definition of the identifier under the cursor.
-* cmd+[: go back
-* cmd+]: go forward
-* alt+F7: find usages of the identifier under the cursor.
-* shift+F6: rename the identifier under the cursor. (Press escape unless you want to overtype the whole identifier.)
-* cmd+7: View the structure of the current file which displays types, methods, and so forth. There is a button to sort the contents alphabetically which is useful for large files.
-* cmd+1: View the project files.
+* `cmd+b`: Go to the definition of the identifier under the cursor.
+* `cmd+[`: go back
+* `cmd+]`: go forward
+* `alt+F7`: find usages of the identifier under the cursor.
+* `shift+F6`: rename the identifier under the cursor. (Press escape unless you want to overtype the whole identifier.)
+* `cmd+7`: View the structure of the current file which displays types, methods, and so forth. There is a button to sort the contents alphabetically which is useful for large files.
+* `cmd+1`: View the project files.
