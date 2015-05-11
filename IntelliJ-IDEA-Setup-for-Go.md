@@ -24,3 +24,7 @@ To run ginkgo when a file is open, click on `Tools->Externals Tools->ginkgo`. Th
 * `shift+F6`: rename the identifier under the cursor. (Press escape unless you want to overtype the whole identifier.)
 * `cmd+7`: View the structure of the current file which displays types, methods, and so forth. There is a button to sort the contents alphabetically which is useful for large files.
 * `cmd+1`: View the project files.
+* `cmd+/`: comment the current line (or the current selection).
+* `cmd+d`: duplicate the current line.
+* `alt+shift+<cursor up>`: move the current line up.
+* `alt+shift+<cursor down>`: move the current line down.
