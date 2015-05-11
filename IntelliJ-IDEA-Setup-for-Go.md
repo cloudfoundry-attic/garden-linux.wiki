@@ -21,6 +21,7 @@ To run ginkgo when a file is open, click on `Tools->Externals Tools->ginkgo`. Th
 * `cmd+[`: go back
 * `cmd+]`: go forward
 * `alt+F7`: find usages of the identifier under the cursor.
+* `cmd+shift+f`: search all the files in the project. (You can also search a directory by right clicking on the direction from the project view and choosing "Find in Path...".)
 * `shift+F6`: rename the identifier under the cursor. (Press escape unless you want to overtype the whole identifier.)
 * `cmd+7`: View the structure of the current file which displays types, methods, and so forth. There is a button to sort the contents alphabetically which is useful for large files.
 * `cmd+1`: View the project files.
