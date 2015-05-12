@@ -7,6 +7,7 @@
 1. Install FlyCut from AppStore (preferences -> open at login)
 1. Install [Divvy](http://mizage.com/divvy) (preferences -> open at login)
 1. Install [tmux](http://tmux.sourceforge.net)
+1. Install [boot2docker](http://boot2docker.io)
 
 ## Setting up git
 
