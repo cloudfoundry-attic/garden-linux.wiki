@@ -10,12 +10,11 @@ To get decent support for Go in IntelliJ IDEA (on Mac OS X):
 
 ## ginkgo support
 
-If you use [ginkgo](https://github.com/onsi/ginkgo) for testing, it's worth adding an "external tool" to be able to run ginkgo in IntelliJ.
+If you use [ginkgo](https://github.com/onsi/ginkgo) for testing, it's worth adding an "external tool" to be able to run ginkgo in IntelliJ:
 
-1. Add an external tool for running ginkgo against the current package:
-    1. Under preferences, search for "External Tools".
-    1. Add an external tool with name `ginkgo`, uncheck the "Synchronize files after execution", specify program `ginkgo`, parameters `watch -race $FileDir$`, and working directory `$FileDir$`.
-    1. Click "Ok" and then "Apply".
+1. Under preferences, search for "External Tools".
+1. Add an external tool with name `ginkgo`, uncheck the "Synchronize files after execution", specify program `ginkgo`, parameters `watch -race $FileDir$`, and working directory `$FileDir$`.
+1. Click "Ok" and then "Apply".
 
 To run ginkgo when a file is open, click on `Tools->Externals Tools->ginkgo`. This will run ginkgo against the package containing the file and then monitor files in the package being changed and run ginkgo again.
 
