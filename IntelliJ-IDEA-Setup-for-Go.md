@@ -3,7 +3,7 @@ To get decent support for Go in IntelliJ IDEA (on Mac OS X):
 1. [Download](https://www.jetbrains.com/idea/download/) IntelliJ IDEA 14.1 or later.
 1. Start IntelliJ.
 1. Install the latest alpha of the [IntelliJ Go Plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin) by following the [instructions](https://github.com/go-lang-plugin-org/go-lang-idea-plugin#go-plugin-for-intellij) to add the alpha repository to IntelliJ and install version 0.9.300 or later of the plugin. After adding the repository, the plugin may not be visible in which case navigate to `Preferences->Plugins->Browse repositories`, select the alpha repository from the drop-down, and then install the plugin.
-1. Edit `/Applications/IntelliJ IDEA 14.1 CE.app/Contents/Info.plist` (or equivalent for your version of IntelliJ) and add the following to the VMOptions:<br/>`-Dgo.target.os=linux`<br/>This enables navigation to Linux-specific source code.
+1. To enable support for Linux-specific source code, edit `/Applications/IntelliJ IDEA 14.1 CE.app/Contents/Info.plist` (or equivalent for your version of IntelliJ) and add the following to the VMOptions setting:<br/>`-Dgo.target.os=linux`.
 1. Edit `/Applications/IntelliJ IDEA 14.1 CE.app/Contents/bin/idea.vmoptions` (or equivalent for your version of IntelliJ) and change the maximum heap and permgen sizes as follows: `Xmx=2048m` and `XX:MaxPermSize=768m`.
 1. Restart IntelliJ.
 1. It is recommended that you set the keymap to "Mac OS X 10.5+" (search for "Keymap" in Preferences).
