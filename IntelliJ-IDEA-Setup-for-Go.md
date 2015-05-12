@@ -7,6 +7,11 @@ To get decent support for Go in IntelliJ IDEA:
 1. Edit `/Applications/IntelliJ IDEA 14.1 CE.app/Contents/bin/idea.vmoptions` (or equivalent for your version of IntelliJ) and change the maximum heap and permgen sizes as follows: `Xmx=2048m` and `XX:MaxPermSize=768m`.
 1. Restart IntelliJ.
 1. Set the keymap to "Mac OS X 10.5+" (search for "Keymap" in Preferences).
+
+## ginkgo support
+
+If you use [ginkgo](https://github.com/onsi/ginkgo) for testing, it's worth adding an "external tool" to be able to run ginkgo in IntelliJ.
+
 1. Add an external tool for running ginkgo against the current package:
     1. Under preferences, search for "External Tools".
     1. Add an external tool with name `ginkgo`, uncheck the "Synchronize files after execution", specify program `ginkgo`, parameters `watch -race $FileDir$`, and working directory `$FileDir$`.
@@ -14,7 +19,7 @@ To get decent support for Go in IntelliJ IDEA:
 
 To run ginkgo when a file is open, click on `Tools->Externals Tools->ginkgo`. This will run ginkgo against the package containing the file and then monitor files in the package being changed and run ginkgo again.
 
-## Useful Features
+## Most Useful Features
 
 * Runs goimports automatically each time a file is saved. (Note that, by default, IntelliJ saves files when it loses focus.)
 * `cmd+b`: Go to the definition of the identifier under the cursor.
