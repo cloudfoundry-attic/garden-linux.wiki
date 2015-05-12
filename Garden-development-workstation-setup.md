@@ -18,9 +18,13 @@
 
 1. Replace the git ci alias in `~/.gitconfig` file for `ci = duet-commit`
 
+## Brew
+
+1. Run `brew doctor` and fix any problems that might occur
+1. `brew update`
+
 ## Setting up golang
 
-1. `brew update`
 1. `brew install go`
 1. `mkdir $HOME/go`
 1. Update `~/.bash_it/lib/custom.bash` with the following:
