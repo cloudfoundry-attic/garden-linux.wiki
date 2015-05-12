@@ -18,7 +18,9 @@ If you use [ginkgo](https://github.com/onsi/ginkgo) for testing, it's worth addi
 
 To run ginkgo when a file is open, click on `Tools->Externals Tools->ginkgo`. This will run ginkgo against the package containing the file and then monitor files in the package being changed and run ginkgo again.
 
-## Most Useful Features
+## Key Features
+
+Here are the key features for Go programmers. The keymap is assumed to be "Mac OS X 10.5+" (see above).
 
 * Runs goimports automatically each time a file is saved. (Note that, by default, IntelliJ saves files when it loses focus.)
 * `cmd+b`: Go to the definition of the identifier under the cursor.
