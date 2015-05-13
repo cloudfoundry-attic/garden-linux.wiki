@@ -2,12 +2,29 @@
 
 1. New machine with Pivotal Dev Image
 1. Upgrade MacOS
-1. Install [ShiftIt](https://github.com/fikovnik/ShiftIt) (preferences -> open at login)
-1. Install [Slack](http://www.slack.com) from AppStore (preferences -> open at login)
-1. Install FlyCut from AppStore (preferences -> open at login)
-1. Install [Divvy](http://mizage.com/divvy) (preferences -> open at login)
-1. Install [tmate](http://tmate.io/)
-1. Install [boot2docker](http://boot2docker.io)
+1. Upgrade brew packages
+    1. Run `brew doctor` and fix any problems that might occur
+    1. `brew update`
+
+## Software
+
+1. [Slack](http://www.slack.com) from AppStore (preferences -> open at login)
+1. FlyCut from AppStore (preferences -> open at login)
+1. [ShiftIt](https://github.com/fikovnik/ShiftIt) (preferences -> open at login)
+1. [Divvy](http://mizage.com/divvy) (preferences -> open at login)
+1. [tmate](http://tmate.io/)
+1. [boot2docker](http://boot2docker.io)
+1. [Source tree](https://www.sourcetreeapp.com/)
+1. sublime
+    1. `brew cask install sublime-text`
+    1. Add [package manager](https://packagecontrol.io/installation)
+    1. Install gosublime package
+1. luan-vim
+    1. `git clone http://github.com/luan/vimfiles.git ~/.vim`
+    1. `~/.vim/install`
+1. IntelliJ
+    1. Download [IntelliJ](https://www.jetbrains.com/idea/download/).
+    1. Follow [instructions](https://github.com/cloudfoundry-incubator/garden-linux/wiki/IntelliJ-IDEA-Setup-for-Go) to setup an IntelliJ project
 
 ## Setting up git
 
@@ -19,11 +36,6 @@
         solo='git solo --global'
 
 1. Replace the git ci alias in `~/.gitconfig` file for `ci = duet-commit`
-
-## Brew
-
-1. Run `brew doctor` and fix any problems that might occur
-1. `brew update`
 
 ## Setting up golang
 
@@ -77,24 +89,6 @@ function workto {
         make install
 
 1. Add `eval "$(direnv hook bash)"` to `~/.bash_it/lib/custom.bash`
-
-# Editors
-
-## sublime
-
-1. `brew cask install sublime-text`
-1. Add [package manager](https://packagecontrol.io/installation)
-1. Install gosublime package
-
-## luan-vim
-
-1. `git clone http://github.com/luan/vimfiles.git ~/.vim`
-1. `~/.vim/install`
-
-## IntelliJ
-
-1. Download [IntelliJ](https://www.jetbrains.com/idea/download/).
-1. Follow [instructions](https://github.com/cloudfoundry-incubator/garden-linux/wiki/IntelliJ-IDEA-Setup-for-Go) to setup an IntelliJ project
 
 # Concourse setup
 
