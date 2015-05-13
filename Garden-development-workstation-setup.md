@@ -23,7 +23,7 @@
     1. `git clone http://github.com/luan/vimfiles.git ~/.vim`
     1. `~/.vim/install`
 1. IntelliJ
-    1. Download [IntelliJ](https://www.jetbrains.com/idea/download/).
+    1. Download [IntelliJ](https://www.jetbrains.com/idea/download/)
     1. Follow [instructions](https://github.com/cloudfoundry-incubator/garden-linux/wiki/IntelliJ-IDEA-Setup-for-Go) to setup an IntelliJ project
 
 ## Setting up git
