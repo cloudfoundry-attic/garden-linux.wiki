@@ -13,10 +13,15 @@ To get decent support for Go in IntelliJ IDEA (on Mac OS X):
 If you use [ginkgo](https://github.com/onsi/ginkgo) for testing, it's worth adding an "external tool" to be able to run ginkgo in IntelliJ:
 
 1. Under preferences, search for "External Tools".
-1. Add an external tool with name `ginkgo`, uncheck the "Synchronize files after execution", specify program `ginkgo`, parameters `watch -race $FileDir$`, and working directory `$FileDir$`.
+1. Add an external tool with name `Ginkgo Watch`, *un*check the *Synchronize files after execution* box, specify program `ginkgo`, parameters `watch -race $FileDir$`, and working directory `$FileDir$`.
+1. Optionally, check the *Show console when standard out changes* and/or *Show console when standard error changes* boxes, which will show the console pane whenever Ginkgo Watch runs.
 1. Click "Ok" and then "Apply".
 
-To run ginkgo when a file is open, click on `Tools->Externals Tools->ginkgo`. This will run ginkgo against the package containing the file and then monitor files in the package being changed and run ginkgo again.
+When it is started the Ginkgo Watch tool will run ginkgo against a package once and thereafter continually monitor the package files and re-run its tests if anything changes.
+
+To start Ginkgo Watch for a package: right-click on the package directory (or any of its files) in the Project hierarchy and select `Externals Tools->Ginkgo Watch` from the pop-up menu.
+
+To stop Ginkgo Watch, click on the red "stop" box in its console pane. If you terminate IntelliJ before doing this, it will warn you that Ginkgo Watch is running before you can exit.
 
 ## Key Features
 
