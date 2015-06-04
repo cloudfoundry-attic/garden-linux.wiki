@@ -8,6 +8,11 @@ To get decent support for Go in IntelliJ IDEA (on Mac OS X):
 1. Restart IntelliJ.
 1. It is recommended that you set the keymap to "Mac OS X 10.5+" (search for "Keymap" in Preferences).
 
+## goimports
+
+1. Install the IntelliJ File Watchers plugin.
+1. Configure a file watcher to run goimports whenever a file is saved.
+
 ## ginkgo support
 
 If you use [ginkgo](https://github.com/onsi/ginkgo) for testing, it's worth adding an "external tool" to be able to run ginkgo in IntelliJ:
