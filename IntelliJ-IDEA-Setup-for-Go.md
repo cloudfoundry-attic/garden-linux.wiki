@@ -11,7 +11,10 @@ To get decent support for Go in IntelliJ IDEA (on Mac OS X):
 ## goimports
 
 1. Install the IntelliJ File Watchers plugin.
-1. Configure a file watcher to run goimports whenever a file is saved.
+1. Configure a file watcher to run goimports whenever a file is saved:
+* Add a file watcher by navigating to Preferences->File Watchers and hit `+`.
+* Provide name `Goimports`, set the File Type to `Go`, add a `Non-godeps` scope with pattern `file[garden-linux]:*/&&!file[garden-linux]:Godeps//*`, add the full path of `goimports` as the Program, and set the Arguments to `-w $FileDir$`.
+* Click Apply and Ok.
 
 ## ginkgo support
 
