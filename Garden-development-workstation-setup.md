@@ -5,6 +5,7 @@
 1. Upgrade brew packages
     1. Run `brew doctor` and fix any problems that might occur
     1. `brew update`
+    1. `brew install caskroom/cask/brew-cask`
 
 ## Software
 
