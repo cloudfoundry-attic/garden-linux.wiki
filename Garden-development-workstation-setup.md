@@ -19,7 +19,7 @@
 1. sublime
     1. `brew cask install sublime-text`
     1. Add [package manager](https://packagecontrol.io/installation)
-    1. Install gosublime package
+    1. Install gosublime package [see install section](https://github.com/DisposaBoy/GoSublime)
 1. luan-vim
     1. `git clone http://github.com/luan/vimfiles.git ~/.vim`
     1. `~/.vim/install`
