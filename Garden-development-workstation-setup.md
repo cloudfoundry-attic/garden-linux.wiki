@@ -31,6 +31,15 @@
 
 1. `gem install git-duet`
 1. Add `~/.git-authors`
+
+        authors:
+          aa: Alex Alpha; alpha
+          bb: Barbara Beta; babete
+        email:
+          domain: pivotal.io
+        email_addresses:
+          bb: beta@otheremail.com
+
 1. Add git aliases in `~/.bash_it/lib/custom.bash`:
 
         alias duet='git duet --global'
